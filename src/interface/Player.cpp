@@ -1,0 +1,2 @@
+#include "../../include/interface/Player.hpp"
+Player::Player(const std::string&n):name_(n),group_(BallGroup::None),pocketedCount_(0){} const std::string& Player::getName()const{return name_;} BallGroup Player::getGroup()const{return group_;} void Player::assignGroup(BallGroup g){group_=g;} void Player::addPocketedBall(){++pocketedCount_;} int Player::getPocketedCount()const{return pocketedCount_;} void Player::reset(){group_=BallGroup::None;pocketedCount_=0;}
