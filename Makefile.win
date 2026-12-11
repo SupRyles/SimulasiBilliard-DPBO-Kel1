@@ -1,0 +1,55 @@
+# Project: SimulasiBilliard_Minggu14
+# Makefile created by Dev-C++ 5.11
+
+CPP      = g++.exe -D__DEBUG__
+CC       = gcc.exe -D__DEBUG__
+WINDRES  = windres.exe
+OBJ      = src/core/Game.o src/core/PlayState.o src/core/ResourceManager.o src/entities/Ball.o src/entities/BallManager.o src/entities/Table.o src/interface/CueStick.o src/interface/HUD.o src/interface/Player.o main.o
+LINKOBJ  = src/core/Game.o src/core/PlayState.o src/core/ResourceManager.o src/entities/Ball.o src/entities/BallManager.o src/entities/Table.o src/interface/CueStick.o src/interface/HUD.o src/interface/Player.o main.o
+LIBS     = -L"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib" -L"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/lib" -static-libgcc -L"C:/SFML-2.4.2/lib" -lsfml-graphics -lsfml-window -lsfml-audio -lsfml-system -g3
+INCS     = -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include" -I"C:/SFML-2.4.2/include"
+CXXINCS  = -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++" -I"C:/SFML-2.4.2/include"
+BIN      = SimulasiBilliard_Minggu14.exe
+CXXFLAGS = $(CXXINCS) -g3 -std=c++11
+CFLAGS   = $(INCS) -g3
+RM       = rm.exe -f
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	${RM} $(OBJ) $(BIN)
+
+$(BIN): $(OBJ)
+	$(CPP) $(LINKOBJ) -o $(BIN) $(LIBS)
+
+src/core/Game.o: src/core/Game.cpp
+	$(CPP) -c src/core/Game.cpp -o src/core/Game.o $(CXXFLAGS)
+
+src/core/PlayState.o: src/core/PlayState.cpp
+	$(CPP) -c src/core/PlayState.cpp -o src/core/PlayState.o $(CXXFLAGS)
+
+src/core/ResourceManager.o: src/core/ResourceManager.cpp
+	$(CPP) -c src/core/ResourceManager.cpp -o src/core/ResourceManager.o $(CXXFLAGS)
+
+src/entities/Ball.o: src/entities/Ball.cpp
+	$(CPP) -c src/entities/Ball.cpp -o src/entities/Ball.o $(CXXFLAGS)
+
+src/entities/BallManager.o: src/entities/BallManager.cpp
+	$(CPP) -c src/entities/BallManager.cpp -o src/entities/BallManager.o $(CXXFLAGS)
+
+src/entities/Table.o: src/entities/Table.cpp
+	$(CPP) -c src/entities/Table.cpp -o src/entities/Table.o $(CXXFLAGS)
+
+src/interface/CueStick.o: src/interface/CueStick.cpp
+	$(CPP) -c src/interface/CueStick.cpp -o src/interface/CueStick.o $(CXXFLAGS)
+
+src/interface/HUD.o: src/interface/HUD.cpp
+	$(CPP) -c src/interface/HUD.cpp -o src/interface/HUD.o $(CXXFLAGS)
+
+src/interface/Player.o: src/interface/Player.cpp
+	$(CPP) -c src/interface/Player.cpp -o src/interface/Player.o $(CXXFLAGS)
+
+main.o: main.cpp
+	$(CPP) -c main.cpp -o main.o $(CXXFLAGS)
