@@ -241,8 +241,8 @@ SimulasiBilliard_FINAL/
 
 1. Pastikan SFML 2.4.2 telah terpasang.
 2. Pastikan konfigurasi compiler dan library SFML sudah sesuai.
-3. Buka folder proyek SimulasiBilliard_Minggu14.
-4. Buka file `SimulasiBilliard_Minggu14.dev` menggunakan Dev-C++.
+3. Buka folder proyek SimulasiBilliard_FINAL.
+4. Buka file `SimulasiBilliard_FINAL.dev` menggunakan Dev-C++.
 5. Periksa konfigurasi direktori include dan library SFML.
 6. Pilih menu Compile & Run.
 7. Tunggu hingga proses kompilasi selesai.
